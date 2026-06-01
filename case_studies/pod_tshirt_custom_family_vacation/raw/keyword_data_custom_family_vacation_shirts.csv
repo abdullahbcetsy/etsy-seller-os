@@ -1,0 +1,111 @@
+################################################################
+# CUSTOM FAMILY VACATION SHIRTS — ANAHTAR KELİME VERİSİ
+# Komut        : /product-validate + /competitor-analysis
+# Niş          : Custom Family Vacation Shirts (POD)
+# Veri kaynağı : erank.io (ücretsiz plan)
+# Doldurulma tarihi: [buraya tarihi yaz]
+#
+# NASIL DOLDURULUR:
+# 1. erank.io → Keyword Explorer bölümüne gir
+# 2. Her satırdaki keyword'ü arama kutusuna yaz
+# 3. Sonuçları ilgili sütunlara gir
+# 4. Ulaşamadığın veri için "?" bırak
+#
+# SÜTUN REHBERI:
+# keyword          → Etsy'de aratılan tam terim
+# aylik_arama      → erank aylık tahmini (ücretsiz planda kısıtlı — "?" bırak)
+# rekabet          → Dusuk / Orta / Yuksek / Cok_Yuksek (erank gösterir)
+# listing_sayisi   → Bu keyword'e karşı kaç aktif listing var
+# fiyat_alt        → İlk sayfada gördüğün en düşük fiyat ($)
+# fiyat_ust        → İlk sayfada gördüğün en yüksek fiyat ($)
+# ilk_sayfa_yorum  → İlk sayfadaki listinglerin tahmini ortalama yorum sayısı
+# trend            → Artıyor / Sabit / Dusuyor (erank trend grafiğinden)
+# sezon            → Yil_boyu / Sezonluk — sezonluksa ay aralığı
+# notlar           → Dikkat çeken gözlem, çelişki, fırsat sinyali
+################################################################
+
+keyword,aylik_arama,rekabet,listing_sayisi,fiyat_alt,fiyat_ust,ilk_sayfa_yorum,trend,sezon,notlar
+
+################################################################
+# BİRİNCİL ANAHTAR KELİMELER — önce bunları doldur
+################################################################
+
+custom family vacation shirts,?,?,?,?,?,?,?,?,
+matching family vacation shirts,?,?,?,?,?,?,?,?,
+personalized family vacation shirts,?,?,?,?,?,?,?,?,
+family vacation shirts matching set,?,?,?,?,?,?,?,?,
+
+################################################################
+# İKİNCİL ANAHTAR KELİMELER — rekabet ve hacim karşılaştırması için
+################################################################
+
+custom family beach shirts,?,?,?,?,?,?,?,?,
+matching family cruise shirts,?,?,?,?,?,?,?,?,
+family reunion shirts personalized,?,?,?,?,?,?,?,?,
+family trip shirts custom 2026,?,?,?,?,?,?,?,?,
+personalized matching shirts vacation,?,?,?,?,?,?,?,?,
+family beach vacation tee shirts,?,?,?,?,?,?,?,?,
+custom group vacation shirts,?,?,?,?,?,?,?,?,
+
+################################################################
+# UZUN KUYRUK — düşük rekabet, niş segment
+################################################################
+
+outer banks family vacation shirts,?,?,?,?,?,?,?,?,
+hawaii family vacation shirts,?,?,?,?,?,?,?,?,
+cancun family vacation shirts,?,?,?,?,?,?,?,?,
+lake house family shirts custom,?,?,?,?,?,?,?,?,
+mountains family vacation shirts,?,?,?,?,?,?,?,?,
+beach trip shirts family matching,?,?,?,?,?,?,?,?,
+family cruise shirts personalized 2026,?,?,?,?,?,?,?,?,
+spring break family shirts custom,?,?,?,?,?,?,?,?,
+
+################################################################
+# POD/TASARIM AÇISINDAN ALTERNATİF TERİMLER
+################################################################
+
+family vacation tshirt personalized,?,?,?,?,?,?,?,?,
+custom matching shirts for family trip,?,?,?,?,?,?,?,?,
+family summer vacation shirts,?,?,?,?,?,?,?,?,
+vacation crew shirts custom,?,?,?,?,?,?,?,?,
+family trip matching tees,?,?,?,?,?,?,?,?,
+
+################################################################
+# KARDEŞ NİŞ — karşılaştırma için (doldurmak zorunda değilsin)
+################################################################
+
+custom family reunion shirts,?,?,?,?,?,?,?,?,
+personalized family shirts gift,?,?,?,?,?,?,?,?,
+matching family christmas shirts,?,?,?,?,?,?,?,?,
+
+################################################################
+# VERI YORUMLAMA KILAVUZU (doldurunca buraya bak)
+################################################################
+#
+# ÖNCELİK SIRASI:
+# 1. Dusuk_rekabet + Artıyor_trend   → hemen test et
+# 2. Orta_rekabet + Sabit_trend      → güçlü konumlandırmayla girilebilir
+# 3. Yuksek_rekabet + Sabit_trend    → zorunlu keyword, ama öne çıkmak zor
+# 4. Cok_Yuksek + herhangi trend     → yeni satıcı için çok riskli
+#
+# SEZONLUK NOT:
+# Bu niş Mart–Ağustos arasında zirve yapar (yaz tatili planlaması).
+# Sezonluk keyword'lerin trend grafiğini bu aylara göre oku.
+# Aralık–Şubat verisi düşük görünse de sezon geldiğinde patlayabilir.
+#
+# fiyat_alt / fiyat_ust NEDEN ÖNEMLİ:
+# İlk sayfa fiyat aralığı senin girebileceğin bandı gösterir.
+# Alt bantta çok kişi varsa fiyat savaşı var — dikkat.
+# Üst bantta az kişi varsa premium konumlandırma fırsatı olabilir.
+#
+# listing_sayisi NEDEN ÖNEMLİ:
+# 10.000 altı → nispeten açık, yeni satıcı görünür olabilir
+# 10.000–50.000 → orta kalabalık, güçlü görsel + title şart
+# 50.000+ → çok kalabalık, uzun kuyruk keyword'e in
+#
+################################################################
+# DOLDURMA NOTU:
+################################################################
+# Bu dosyayı kaydettiğinde /product-validate komutuna referans ver:
+# /product-validate data/raw/market/keyword_data_custom_family_vacation_shirts.csv
+################################################################

@@ -1,0 +1,273 @@
+================================================================
+CUSTOM FAMILY VACATION SHIRTS — RAKİP LİSTİNG VERİSİ
+================================================================
+Komut        : /competitor-analysis
+Niş          : Custom Family Vacation Shirts (POD)
+Veri kaynağı : Etsy.com — manuel kopyalama
+Minimum      : 10 listing (ideal: 15)
+Arama terimi : "custom family vacation shirts" (default sıralama)
+Doldurulma tarihi: [buraya tarihi yaz]
+
+NASIL DOLDURULUR:
+1. Etsy'de "custom family vacation shirts" ara
+2. Sıralamayı değiştirme — "Most Relevant" olarak bırak
+3. İlk sayfadaki listingleri aç (birer birer)
+4. Aşağıdaki alanları kopyala-yapıştır veya elle doldur
+5. "Ships from" alanı için: listing'in altına veya kargo bilgisine bak
+   — "Ships from United States" ama seller konumu farklıysa POD sinyali
+   — "Fulfilled by Printful" veya "Printify" açıklamada geçiyorsa not et
+6. En az 3 yüksek review'lu (500+), 4 orta (50–500), 3 düşük (1–50) seç
+
+POD TESPİT İPUCU:
+- "Ships from" → seller konumundan farklı bir eyalet/ülkeyse POD olabilir
+- Açıklamada "production partner", "printed by", "fulfilled by" geçiyorsa POD
+- Teslimat süresi 7–14 gün yazıyorsa POD olasılığı yüksek
+- Kargo maliyeti $4–8 arasında tek gömlek için yazıyorsa POD
+================================================================
+
+====================================================================
+LİSTİNG #1
+====================================================================
+BAŞLIK:
+[başlığın tamamını buraya kopyala]
+
+FİYAT:
+Tek gömlek: $[      ]
+Set/paket varsa: $[      ] / [      ] kişilik
+
+VARYASYON YAPISI:
+Renk seçenekleri: [      ]
+Beden seçenekleri: [XS / S / M / L / XL / 2XL / 3XL — hangisi var?]
+Unisex mi / Kadın-Erkek ayrı mı / Çocuk bedenli mi?
+
+KİŞİSELLEŞTİRME ALANLARI (checkout'ta ne soruluyor?):
+□ İsim  □ Yıl  □ Destinasyon  □ Grup rolü (Mom/Dad/Kids)  □ Metin serbest
+Açıklama: [      ]
+
+REVIEW / SATIŞ:
+Review sayısı: [      ]   Ortalama yıldız: [      ]
+"Star Seller" rozeti: [Evet / Hayır]
+
+POD TESPİTİ:
+Ships from: [      ]
+Seller konumu: [      ]
+Açıklamada POD ifadesi: [Evet / Hayır / Belirsiz]
+Tahmini POD sağlayıcı: [Printful / Printify / Gelato / Diğer / Bilinmiyor]
+
+KARGO BİLGİSİ:
+Tahmini teslimat süresi: [      ]
+Kargo ücreti (tek ürün): $[      ]
+
+İLK GÖRSEL:
+Tür: [Flat lay / Model üstünde / Mockup / Aile fotoğrafı / Lifestyle]
+Arka plan: [Beyaz / Sahne / Doğal / Diğer]
+Gömlek rengi görselde: [      ]
+Tasarım baskı yeri: [Göğüs / Sırt / Cep / Tüm ön]
+Boyut/ölçek referansı var mı: [Evet / Hayır]
+
+AÇIKLAMA İLK PARAGRAFI:
+"[buraya kopyala-yapıştır]"
+
+TAG LİSTESİ:
+[varsa kopyala — yoksa "Erişilemiyor" yaz]
+
+ÖZEL NOTLAR:
+[Dikkat çeken bir şey var mı? Tasarım stili, font, ek ürün vb.]
+
+====================================================================
+LİSTİNG #2
+====================================================================
+BAŞLIK:
+[      ]
+
+FİYAT:
+Tek gömlek: $[      ]
+Set/paket: $[      ]
+
+VARYASYON YAPISI:
+Renk seçenekleri: [      ]
+Bedenler: [      ]
+Kesim tipi: [      ]
+
+KİŞİSELLEŞTİRME ALANLARI:
+□ İsim  □ Yıl  □ Destinasyon  □ Grup rolü  □ Metin serbest
+Açıklama: [      ]
+
+REVIEW / SATIŞ:
+Review: [      ]   Yıldız: [      ]   Star Seller: [      ]
+
+POD TESPİTİ:
+Ships from: [      ]
+Seller konumu: [      ]
+POD ifadesi: [      ]
+Tahmini sağlayıcı: [      ]
+
+KARGO:
+Teslimat süresi: [      ]   Kargo ücreti: $[      ]
+
+İLK GÖRSEL:
+Tür: [      ]   Arka plan: [      ]   Renk: [      ]
+Baskı yeri: [      ]   Boyut ref: [      ]
+
+AÇIKLAMA İLK PARAGRAFI:
+"[      ]"
+
+TAG LİSTESİ:
+[      ]
+
+ÖZEL NOTLAR:
+[      ]
+
+====================================================================
+LİSTİNG #3
+====================================================================
+BAŞLIK:
+[      ]
+
+FİYAT:
+Tek gömlek: $[      ]
+Set/paket: $[      ]
+
+VARYASYON YAPISI:
+Renk: [      ]   Bedenler: [      ]   Kesim: [      ]
+
+KİŞİSELLEŞTİRME:
+□ İsim  □ Yıl  □ Destinasyon  □ Grup rolü  □ Metin serbest
+Açıklama: [      ]
+
+REVIEW / SATIŞ:
+Review: [      ]   Yıldız: [      ]   Star Seller: [      ]
+
+POD TESPİTİ:
+Ships from: [      ]   Seller konumu: [      ]
+POD ifadesi: [      ]   Tahmini sağlayıcı: [      ]
+
+KARGO:
+Teslimat: [      ]   Ücret: $[      ]
+
+İLK GÖRSEL:
+Tür: [      ]   Arka plan: [      ]   Renk: [      ]
+Baskı yeri: [      ]   Boyut ref: [      ]
+
+AÇIKLAMA İLK PARAGRAFI:
+"[      ]"
+
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #4
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #5
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #6
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #7
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #8
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #9
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+LİSTİNG #10
+====================================================================
+BAŞLIK: [      ]
+FİYAT: $[      ]
+VARYASYON: [      ]
+KİŞİSELLEŞTİRME: [      ]
+REVIEW: [      ] / [      ] yıldız / Star Seller: [      ]
+POD: Ships from [      ] / Sağlayıcı: [      ]
+KARGO: [      ] gün / $[      ]
+GÖRSEL: [      ]
+AÇIKLAMA İLK PARAGRAFI: "[      ]"
+TAGLAR: [      ]
+NOTLAR: [      ]
+
+====================================================================
+EK LİSTİNGLER (#11–15 isteğe bağlı, aynı format)
+====================================================================
+[devam et...]
+
+================================================================
+DOLDURMA NOTU:
+================================================================
+Bu dosyayı kaydettiğinde /competitor-analysis komutuna şunu yaz:
+/competitor-analysis data/raw/competitors/listings/custom_family_vacation_shirts_listings.txt
+================================================================

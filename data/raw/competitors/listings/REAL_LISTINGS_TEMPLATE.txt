@@ -1,0 +1,136 @@
+================================================================
+ETSİ RAKİP LİSTİNG VERİSİ — DOLDURMA ŞABLONU
+================================================================
+Komut: /competitor-analysis
+Minimum listing sayısı: 5 (pattern için)
+İdeal listing sayısı : 10-15 (ilk sayfa + ikinci sayfa)
+
+NASIL TOPLANIR:
+1. Etsy'de hedef anahtar kelimeyi ara (örn: "personalized leather wallet men")
+2. İlk sayfadaki listeleri sırala: "Most Relevant" (default)
+3. İlk 10 listing'i aç — her birinin şu bilgilerini kopyala:
+   - Tam başlık (adres çubuğundan değil, sayfadan kopyala)
+   - Fiyat
+   - Tag listesi (sayfanın alt kısmında "Explore related searches" veya
+     "Tags" bölümünden — eğer görünmüyorsa atla)
+   - İlk görselin ne gösterdiğini kendi gözlemlerinle not et
+   - Açıklamanın ilk paragrafını kopyala (scroll etmeden görünen kısım)
+   - Varsa: kaç satış / kaç review
+
+NE KOPYALANIR:
+✓ Başlığın tamamı (kısaltma)
+✓ Fiyat (tam)
+✓ Etiketler/taglar (varsa erişilebildiyse)
+✓ İlk görselin içeriği (kendi gözlemin — "beyaz arka planda ürün" gibi)
+✓ Açıklamanın ilk paragrafı
+✓ Review ve satış sayısı (varsa)
+
+NE KOPYALANMAZ:
+✗ Mağaza sahibinin kişisel bilgileri
+✗ Tüm açıklama (sadece ilk paragraf yeterli)
+✗ Müşteri bilgileri
+
+TAG NASIL BULUNUR:
+- Yöntem 1: Listing sayfasının altında "Explore related searches" bölümü
+- Yöntem 2: Erank.io'da listing URL'sini analiz et (tag görünür)
+- Yöntem 3: Etsy Marketplace Insights (seller account gerekir)
+- Tag bulunamazsa: "Erişilemiyor" yaz, atla
+
+FORMAT:
+====================================================================
+LİSTİNG #[numara]
+====================================================================
+BAŞLIK:
+[başlığın tamamı]
+
+FİYAT: $[XX.XX]
+
+TAG LİSTESİ:
+[tag1], [tag2], [tag3], [...]
+(Erişilemediyse: "Erişilemiyor")
+
+REVIEW / SATIŞ:
+[X review] / [satış sayısı varsa — genelde gizli]
+
+İLK GÖRSEL AÇIKLAMASI:
+[Kendi gözlemini yaz: "Beyaz arka planda kapaksız ürün — isim gravürü
+görünüyor. Boyut referansı yok." gibi]
+
+AÇIKLAMA İLK PARAGRAFI:
+"[kopyala-yapıştır]"
+
+================================================================
+ÖRNEK DOLDURULMUŞ VERİ (nasıl görünmeli):
+================================================================
+
+====================================================================
+LİSTİNG #1
+====================================================================
+BAŞLIK:
+Personalized Leather Wallet, Custom Engraved Wallet for Men, Husband Gift,
+Boyfriend Gift, Anniversary Gift, Groomsmen Gift, Monogram Wallet
+
+FİYAT: $44.00
+
+TAG LİSTESİ:
+personalized wallet, leather wallet men, husband gift, boyfriend gift,
+anniversary gift, groomsmen gift, monogram wallet, engraved wallet,
+gift for him, mens wallet personalized, custom leather wallet,
+unique gift men, wedding gift
+
+REVIEW / SATIŞ:
+2.847 review / satış sayısı gizli
+
+İLK GÖRSEL AÇIKLAMASI:
+Siyah arka plan, ürün yatay konumda. Sol tarafta açık cüzdan —
+kart bölmeleri görünüyor. Sağ tarafta monogram yakın çekim. Boyut
+referansı yok. Stüdyo çekimi, kurumsal görünüm.
+
+AÇIKLAMA İLK PARAGRAFI:
+"Looking for a gift that's both practical and personal? Our handcrafted
+leather wallets are made from full-grain leather and personalized with
+your choice of initials, name, or a short message. Each wallet arrives
+in a premium gift box — no wrapping required."
+
+====================================================================
+LİSTİNG #2
+====================================================================
+BAŞLIK:
+Gifts for Men Who Have Everything — Personalized Leather Wallet,
+Engraved Mens Wallet, Birthday Gift Husband, Custom Monogram Gift Him
+
+FİYAT: $52.00
+
+TAG LİSTESİ:
+gifts for men who have everything, personalized leather wallet,
+engraved mens wallet, birthday gift husband, monogram gift him,
+hard to shop for men, leather wallet personalized, husband birthday,
+custom wallet men, meaningful gift, practical gift him, unique mens gift,
+anniversary leather gift
+
+REVIEW / SATIŞ:
+387 review / satış sayısı gizli
+
+İLK GÖRSEL AÇIKLAMASI:
+Lifestyle fotoğraf. Kahve fincanı ve deri defter yanında cüzdan —
+masa üstü bağlamı. Işık sıcak ve doğal. Monogram açıkça görünüyor.
+Boyut hissi veriyor. Paket görünmüyor.
+
+AÇIKLAMA İLK PARAGRAFI:
+"You know that person on your list who already has everything? The one
+who says 'don't get me anything' and means it? This wallet is for him.
+His initials. Your message. Something he'll reach for every single day."
+
+[5-15 listing arasında devam et...]
+
+================================================================
+NOTLAR:
+================================================================
+- Her listing için aynı formatı koru — /competitor-analysis
+  karşılaştırma yapabilsin
+- Listingleri ilk sayfadan al, filtreyi değiştirme (default sıralama)
+- "Best Seller" ve "Star Seller" rozetlerini not et — varsa belirt
+- Farklı anahtar kelimeler için ayrı dosya oluştur:
+  listings_leather_wallet.txt / listings_wooden_tumbler.txt gibi
+- Fiyatı indirimde olan listingleri tespit et ve "[İNDİRİMDE]" ekle
+================================================================

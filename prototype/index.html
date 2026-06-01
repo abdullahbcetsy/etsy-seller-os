@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etsy Seller OS — Etsy'ye Doğru Bilgiyle Başla</title>
+  <style>
+    /* ── Reset ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Tokens ── */
+    :root {
+      --accent:        #059669;
+      --accent-light:  #D1FAE5;
+      --accent-mid:    #A7F3D0;
+      --accent-dark:   #047857;
+      --bg:            #F8FAFC;
+      --white:         #FFFFFF;
+      --text:          #111827;
+      --text-2:        #374151;
+      --text-3:        #6B7280;
+      --border:        #E5E7EB;
+      --border-2:      #D1D5DB;
+      --shadow-sm:     0 1px 3px rgba(0,0,0,.08);
+      --shadow:        0 4px 12px rgba(0,0,0,.07);
+      --r:             12px;
+      --r-sm:          8px;
+    }
+
+    /* ── Base ── */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* ── Screens ── */
+    .screen { display: none; }
+    .screen.active { display: block; }
+
+    /* ── Sticky Header ── */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      background: var(--accent);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .btn-ghost {
+      background: none;
+      border: 1.5px solid var(--border-2);
+      color: var(--text-3);
+      padding: 7px 16px;
+      border-radius: var(--r-sm);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 13px 26px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(5,150,105,.3); }
+    .btn-secondary { background: var(--white); color: var(--text-2); border: 1.5px solid var(--border-2); }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-lg { padding: 16px 32px; font-size: 17px; }
+
+    /* ── Layout ── */
+    .wrap   { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .wrap-sm { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+    .wrap-md { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ════════════════════════════════════
+       LANDING
+    ════════════════════════════════════ */
+
+    /* Hero */
+    .hero {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 88px 24px 72px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      border: 1px solid var(--accent-mid);
+      padding: 5px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -.03em;
+      color: var(--text);
+      margin-bottom: 22px;
+    }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+
+    .hero-sub {
+      font-size: 18px;
+      color: var(--text-3);
+      max-width: 460px;
+      margin: 0 auto 38px;
+      line-height: 1.6;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .trust-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-3);
+      flex-wrap: wrap;
+    }
+    .trust-dot { width: 3px; height: 3px; background: var(--border-2); border-radius: 50%; }
+
+    /* How */
+    .how-section { padding: 72px 24px; }
+    .section-eyebrow {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      margin-bottom: 44px;
+      color: var(--text);
+    }
+
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .step-card {
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .step-num {
+      width: 42px;
+      height: 42px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800;
+      font-size: 17px;
+      margin: 0 auto 18px;
+    }
+    .step-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .step-card p  { font-size: 14px; color: var(--text-3); line-height: 1.55; }
+
+    /* Features */
+    .features-section { padding: 0 24px 72px; }
+    .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .feat-card { padding: 22px; }
+    .feat-icon {
+      width: 40px; height: 40px;
+      background: var(--accent-light);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      margin-bottom: 14px;
+    }
+    .feat-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .feat-card p  { font-size: 13px; color: var(--text-3); line-height: 1.55; }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: var(--text);
+      color: #fff;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .cta-banner h2 { font-size: 28px; font-weight: 700; margin-bottom: 10px; }
+    .cta-banner p  { color: #9CA3AF; font-size: 15px; margin-bottom: 30px; }
+    .cta-banner .btn-primary { background: var(--accent); }
+
+    /* ════════════════════════════════════
+       ONBOARDING
+    ════════════════════════════════════ */
+
+    #onboarding { background: var(--bg); min-height: 100vh; }
+
+    .ob-wrap {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* Progress */
+    .progress-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .progress-bar-track {
+      flex: 1;
+      height: 5px;
+      background: var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 3px;
+      transition: width .35s ease;
+    }
+    .progress-label { font-size: 13px; color: var(--text-3); white-space: nowrap; }
+
+    /* Steps */
+    .ob-step { display: none; }
+    .ob-step.active { display: block; }
+
+    .q-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .q-title {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+    .q-sub {
+      font-size: 15px;
+      color: var(--text-3);
+      margin-bottom: 26px;
+    }
+
+    /* Option cards */
+    .opt-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .opt {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 18px;
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--r-sm);
+      cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .opt:hover { border-color: var(--accent); }
+    .opt.sel   { border-color: var(--accent); background: var(--accent-light); }
+
+    .opt-radio {
+      width: 20px; height: 20px;
+      border: 2px solid var(--border-2);
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      transition: all .15s;
+    }
+    .opt.sel .opt-radio { border-color: var(--accent); background: var(--accent); }
+    .opt.sel .opt-radio::after {
+      content: '';
+      width: 8px; height: 8px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .opt-body {}
+    .opt-title { font-size: 15px; font-weight: 500; }
+    .opt-hint  { font-size: 13px; color: var(--text-3); margin-top: 2px; }
+
+    /* Text area */
+    .ob-textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border: 2px solid var(--border);
+      border-radius: var(--r-sm);
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--white);
+      resize: none;
+      transition: border-color .15s;
+      line-height: 1.6;
+    }
+    .ob-textarea:focus { outline: none; border-color: var(--accent); }
+    .ob-hint { font-size: 13px; color: var(--text-3); margin-top: 8px; }
+
+    /* Priority 2-col */
+    .pri-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    .pri-card {
+      padding: 22px 16px;
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--r-sm);
+      text-align: center;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .pri-card:hover { border-color: var(--accent); }
+    .pri-card.sel   { border-color: var(--accent); background: var(--accent-light); }
+    .pri-emoji { font-size: 30px; margin-bottom: 10px; }
+    .pri-card h4 { font-size: 15px; font-weight: 600; margin-bottom: 5px; }
+    .pri-card p  { font-size: 13px; color: var(--text-3); line-height: 1.5; }
+
+    /* Nav */
+    .ob-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 28px;
+    }
+
+    /* ════════════════════════════════════
+       ROADMAP
+    ════════════════════════════════════ */
+
+    #roadmap { background: var(--bg); min-height: 100vh; }
+
+    /* Roadmap header */
+    .rm-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 24px;
+    }
+    .rm-header-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .rm-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+    .rm-sub   { font-size: 14px; color: var(--text-3); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .chip {
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      border: 1px solid var(--accent-mid);
+      padding: 4px 12px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* Roadmap body */
+    .rm-body { max-width: 680px; margin: 0 auto; padding: 32px 20px 80px; }
+
+    .week-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--text-3);
+      margin-bottom: 12px;
+      margin-top: 32px;
+    }
+    .week-label:first-child { margin-top: 0; }
+
+    /* Day card */
+    .day-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 10px;
+      overflow: hidden;
+      transition: box-shadow .15s;
+    }
+    .day-card:hover { box-shadow: var(--shadow); }
+
+    .day-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 20px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .day-num {
+      width: 36px; height: 36px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      border-radius: 9px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .day-info { flex: 1; min-width: 0; }
+    .day-title { font-size: 16px; font-weight: 600; color: var(--text); }
+    .day-meta  { font-size: 13px; color: var(--text-3); margin-top: 2px; }
+
+    .day-chevron {
+      color: var(--text-3);
+      font-size: 18px;
+      transition: transform .2s;
+      flex-shrink: 0;
+    }
+    .day-card.open .day-chevron { transform: rotate(180deg); }
+
+    /* Day body */
+    .day-body {
+      display: none;
+      padding: 16px 20px 20px;
+      border-top: 1px solid var(--border);
+    }
+    .day-card.open .day-body { display: block; }
+
+    .day-desc {
+      font-size: 14px;
+      color: var(--text-2);
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+    /* Checklist */
+    .checklist { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+    .cl-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text-2); }
+
+    .cl-box {
+      width: 20px; height: 20px;
+      border: 2px solid var(--border-2);
+      border-radius: 5px;
+      flex-shrink: 0;
+      margin-top: 1px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: #fff;
+      transition: all .15s;
+    }
+    .cl-box.done { background: var(--accent); border-color: var(--accent); }
+
+    /* Badges */
+    .badge-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+
+    .src-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      color: #166534;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .risk-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* Completion card */
+    .completion-card {
+      text-align: center;
+      padding: 28px 24px;
+      margin-top: 24px;
+    }
+    .completion-card h3 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+    .completion-card p  { font-size: 14px; color: var(--text-3); margin-bottom: 20px; }
+
+    /* ── Responsive ── */
+    @media (max-width: 500px) {
+      .pri-grid    { grid-template-columns: 1fr; }
+      .hero h1     { font-size: 30px; }
+      .hero-sub    { font-size: 16px; }
+      .steps       { grid-template-columns: 1fr; }
+      .feat-grid   { grid-template-columns: 1fr; }
+      .rm-header-inner { flex-direction: column; }
+      .site-header { padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░░░ HEADER ░░░░ -->
+<header class="site-header">
+  <div class="logo" onclick="showScreen('landing')">
+    <div class="logo-mark">E</div>
+    Etsy Seller OS
+  </div>
+  <button class="btn-ghost" id="header-back" style="display:none" onclick="showScreen('landing')">← Ana Sayfa</button>
+</header>
+
+
+<!-- ░░░░ LANDING ░░░░ -->
+<div id="landing" class="screen active">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="badge">✦ Etsy Seller Handbook Verileri</div>
+    <h1>Etsy'ye başla.<br><em>Doğru bilgiyle.</em></h1>
+    <p class="hero-sub">Resmi Etsy kaynaklarına dayalı, sana özel 30 günlük başlangıç yol haritası.</p>
+    <div class="hero-actions">
+      <button class="btn btn-primary btn-lg" onclick="goToOnboarding()">
+        Yol Haritamı Oluştur →
+      </button>
+      <div class="trust-row">
+        <span>Etsy Seller Handbook</span>
+        <div class="trust-dot"></div>
+        <span>Help Center</span>
+        <div class="trust-dot"></div>
+        <span>Resmi Policy Sayfaları</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-section">
+    <div class="wrap">
+      <div class="section-eyebrow">Nasıl Çalışır</div>
+      <div class="section-title">3 adımda başla</div>
+      <div class="steps">
+        <div class="step-card card">
+          <div class="step-num">1</div>
+          <h3>Profilini oluştur</h3>
+          <p>Bütçeni, zamanını ve ürün fikrini söyle. 2 dakika sürer.</p>
+        </div>
+        <div class="step-card card">
+          <div class="step-num">2</div>
+          <h3>Yol haritanı al</h3>
+          <p>Sana özel 30 günlük, gün bazlı başlangıç planı anında oluşur.</p>
+        </div>
+        <div class="step-card card">
+          <div class="step-num">3</div>
+          <h3>Risklerini kontrol et</h3>
+          <p>Ürününü ve listing'ini Etsy policy'sine karşı tara. Hesap risksiz başla.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-section">
+    <div class="wrap">
+      <div class="section-eyebrow">Araçlar</div>
+      <div class="section-title">Sana ne sunuyoruz</div>
+      <div class="feat-grid">
+        <div class="feat-card card">
+          <div class="feat-icon">🗺</div>
+          <h3>Kişisel Yol Haritası</h3>
+          <p>Bütçen ve zamanına göre kalibre edilmiş, gün bazlı 30 günlük plan.</p>
+        </div>
+        <div class="feat-card card">
+          <div class="feat-icon">🛡</div>
+          <h3>Policy Guard</h3>
+          <p>Ürününü ve iş modelini Etsy politikasına karşı tara. Hesap güvende kalır.</p>
+        </div>
+        <div class="feat-card card">
+          <div class="feat-icon">📋</div>
+          <h3>Listing Audit</h3>
+          <p>Taslak listing'ini resmi kurallara göre denetle ve puanla.</p>
+        </div>
+        <div class="feat-card card">
+          <div class="feat-icon">📚</div>
+          <h3>Bilgi Kütüphanesi</h3>
+          <p>Etsy Seller Handbook'tan süzülmüş, güven skorlu bilgi tabanı.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <h2>Etsy'ye hazır mısın?</h2>
+    <p>Uydurma yok. Kaynak yoksa söyler. Etsy resmi belgelerinden geliyor.</p>
+    <button class="btn btn-primary btn-lg" onclick="goToOnboarding()">Başla — Ücretsiz →</button>
+  </section>
+
+</div><!-- /landing -->
+
+
+<!-- ░░░░ ONBOARDING ░░░░ -->
+<div id="onboarding" class="screen">
+  <div class="ob-wrap">
+
+    <!-- Progress -->
+    <div class="progress-bar">
+      <span class="progress-label" id="ob-step-label">Adım 1 / 4</span>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="ob-progress" style="width:25%"></div>
+      </div>
+    </div>
+
+    <!-- ADIM 1: Bütçe -->
+    <div class="ob-step active" id="ob-1">
+      <div class="q-eyebrow">Bütçe</div>
+      <div class="q-title">Etsy'ye başlamak için ne kadar bütçen var?</div>
+      <div class="q-sub">İlk 30 gün için ayırabileceğin toplam miktar.</div>
+      <div class="opt-list">
+        <div class="opt" onclick="pick(this,'budget','100$ altı')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">100$ altı</div>
+            <div class="opt-hint">Ücretsiz araçlarla başlıyoruz</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'budget','100 – 300$')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">100 – 300$</div>
+            <div class="opt-hint">Örnek + küçük reklam bütçesi</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'budget','300 – 500$')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">300 – 500$</div>
+            <div class="opt-hint">Örnek, araçlar ve reklam</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'budget','500$+')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">500$+</div>
+            <div class="opt-hint">Stok + reklam + araçlar</div>
+          </div>
+        </div>
+      </div>
+      <div class="ob-nav">
+        <div></div>
+        <button class="btn btn-primary" onclick="obNext()">Devam →</button>
+      </div>
+    </div>
+
+    <!-- ADIM 2: Zaman -->
+    <div class="ob-step" id="ob-2">
+      <div class="q-eyebrow">Haftalık Zaman</div>
+      <div class="q-title">Haftada Etsy için ne kadar zaman ayırabilirsin?</div>
+      <div class="q-sub">Ortalama bir hafta için düşün.</div>
+      <div class="opt-list">
+        <div class="opt" onclick="pick(this,'time','5 saatten az')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">5 saatten az</div>
+            <div class="opt-hint">Haftada birkaç saat</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'time','5 – 10 saat')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">5 – 10 saat</div>
+            <div class="opt-hint">Part-time ilgi</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'time','10 – 20 saat')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">10 – 20 saat</div>
+            <div class="opt-hint">Ciddi part-time</div>
+          </div>
+        </div>
+        <div class="opt" onclick="pick(this,'time','20+ saat')">
+          <div class="opt-radio"></div>
+          <div class="opt-body">
+            <div class="opt-title">20+ saat</div>
+            <div class="opt-hint">Full-time yaklaşım</div>
+          </div>
+        </div>
+      </div>
+      <div class="ob-nav">
+        <button class="btn btn-secondary" onclick="obPrev()">← Geri</button>
+        <button class="btn btn-primary" onclick="obNext()">Devam →</button>
+      </div>
+    </div>
+
+    <!-- ADIM 3: Ürün -->
+    <div class="ob-step" id="ob-3">
+      <div class="q-eyebrow">Ürün Fikri</div>
+      <div class="q-title">Ne satmak istiyorsun?</div>
+      <div class="q-sub">Henüz bilmiyorsan "henüz bilmiyorum" yaz — genel plan çıkarırız.</div>
+      <textarea
+        class="ob-textarea"
+        id="product-txt"
+        rows="4"
+        placeholder="Örn: Kişiselleştirilmiş ahşap termos, dijital planlayıcı, el örgüsü şapka..."
+      ></textarea>
+      <div class="ob-hint">⌨ Ne kadar spesifik olursan yol haritası o kadar kişisel olur.</div>
+      <div class="ob-nav">
+        <button class="btn btn-secondary" onclick="obPrev()">← Geri</button>
+        <button class="btn btn-primary" onclick="obNext()">Devam →</button>
+      </div>
+    </div>
+
+    <!-- ADIM 4: Öncelik -->
+    <div class="ob-step" id="ob-4">
+      <div class="q-eyebrow">Öncelik</div>
+      <div class="q-title">Sana hangi yaklaşım uygun?</div>
+      <div class="q-sub">Yol haritasının temposunu ve sırasını bu belirler.</div>
+      <div class="pri-grid">
+        <div class="pri-card" onclick="pickPri(this,'hızlı')">
+          <div class="pri-emoji">⚡</div>
+          <h4>Hızlı Başla</h4>
+          <p>İlk satış önce gelsin. Sonra optimize ederiz.</p>
+        </div>
+        <div class="pri-card" onclick="pickPri(this,'sağlam')">
+          <div class="pri-emoji">🏗</div>
+          <h4>Sağlam Temel</h4>
+          <p>Her adımı doğru at. Acele etme.</p>
+        </div>
+      </div>
+      <div class="ob-nav" style="margin-top:28px">
+        <button class="btn btn-secondary" onclick="obPrev()">← Geri</button>
+        <button class="btn btn-primary" onclick="obSubmit()">Yol Haritamı Oluştur →</button>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /onboarding -->
+
+
+<!-- ░░░░ ROADMAP ░░░░ -->
+<div id="roadmap" class="screen">
+
+  <div class="rm-header">
+    <div class="wrap">
+      <div class="rm-header-inner">
+        <div>
+          <div class="rm-title">Senin 30 Günlük Yol Haritan</div>
+          <div class="rm-sub">Etsy Seller Handbook'a dayalı kişisel başlangıç planı</div>
+        </div>
+        <button class="btn btn-secondary" style="font-size:13px;padding:8px 14px" onclick="showScreen('onboarding')">Profili Düzenle</button>
+      </div>
+      <div class="chips" id="rm-chips"></div>
+    </div>
+  </div>
+
+  <div class="rm-body">
+
+    <div class="week-label">HAFTA 1 — TEMEL HAZIRLIK</div>
+
+    <!-- Gün 1 -->
+    <div class="day-card" id="dc-1">
+      <div class="day-head" onclick="toggleDay('dc-1')">
+        <div class="day-num">1</div>
+        <div class="day-info">
+          <div class="day-title">Mağaza kurulumu ve dil seçimi</div>
+          <div class="day-meta">~1.5 saat &nbsp;·&nbsp; Temel kurulum</div>
+        </div>
+        <div class="day-chevron">▾</div>
+      </div>
+      <div class="day-body">
+        <p class="day-desc">
+          Etsy'ye kaydol ve mağaza kurulum sihirbazını başlat.
+          <strong>Mağaza dilini bu adımda çok dikkatli seç — sonradan değiştirilemez.</strong>
+          Hedef pazarın hangi dilde arama yapacağını düşünerek karar ver.
+          Çoğu satıcı ABD pazarı için English seçer.
+        </p>
+        <div class="checklist">
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>etsy.com/sell adresine git — masaüstü tarayıcıdan</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Mağaza dilini seç (English önerilen — ABD pazarı için)</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Para birimi ve ülkeyi belirle</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Mağaza adını gir: 4–20 karakter, boşluksuz, telif ihlali yok</span></div>
+        </div>
+        <div class="badge-row">
+          <div class="src-badge">✓ Kaynak: Etsy resmi bilgi çekirdeği · Güven 4/5</div>
+          <div class="risk-badge">⚠ Dil kalıcıdır — değiştirilemez</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gün 2 -->
+    <div class="day-card" id="dc-2">
+      <div class="day-head" onclick="toggleDay('dc-2')">
+        <div class="day-num">2</div>
+        <div class="day-info">
+          <div class="day-title">Kimlik, ödeme ve banka doğrulama</div>
+          <div class="day-meta">~2 saat &nbsp;·&nbsp; Hesap güvenliği</div>
+        </div>
+        <div class="day-chevron">▾</div>
+      </div>
+      <div class="day-body">
+        <p class="day-desc">
+          Etsy, hesap güvenliği için kimlik doğrulama ve banka hesabı zorunlu tutar.
+          <strong>Kimlik belgesindeki isim ile banka hesabındaki isim birebir eşleşmeli</strong>
+          — uyuşmazlık ödemeyi kalıcı olarak bloke eder.
+          Kurulumun sonunda ~15 USD tek seferlik ücret alınır, iade edilmez.
+        </p>
+        <div class="checklist">
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Kimlik doğrulama (Persona): ehliyet veya pasaport + selfie yükle</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>İki adımlı doğrulamayı (2FA) etkinleştir</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Banka hesabını ekle — isim kimlikle birebir eşleşmeli</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Kredi/banka kartı ekle (Etsy faturalar için kullanır)</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>~15 USD kurulum ücretini onayla (tek seferlik, iade edilmez)</span></div>
+        </div>
+        <div class="badge-row">
+          <div class="src-badge">✓ Kaynak: Etsy resmi bilgi çekirdeği · Güven 4/5</div>
+          <div class="risk-badge">⚠ İsim uyuşmazlığı ödemeyi bloke eder</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gün 3 -->
+    <div class="day-card" id="dc-3">
+      <div class="day-head" onclick="toggleDay('dc-3')">
+        <div class="day-num">3</div>
+        <div class="day-info">
+          <div class="day-title">İlk listing hazırlık checklist'i</div>
+          <div class="day-meta">~1 saat &nbsp;·&nbsp; İçerik hazırlığı</div>
+        </div>
+        <div class="day-chevron">▾</div>
+      </div>
+      <div class="day-body">
+        <p class="day-desc">
+          Mağaza yayına girebilmek için en az bir listing gerekiyor.
+          Bugün listing'i yayına almadan önce hazırlık yapıyoruz:
+          başlık taslağı, tag listesi ve fotoğraf planı.
+          <strong>İlk başlık yayınlandığında URL kalıcı oluşur</strong> — sonradan başlık değişse de URL değişmez.
+        </p>
+        <div class="checklist">
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Başlık taslağı yaz — maks. 140 karakter, fiyat/kargo bilgisi olmadan</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>13 tag listesi hazırla — müşterinin arama kutusuna yazdığı kelimeler</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Fotoğraf planı: min. 2000px, maks. 20 fotoğraf, stok görsel kullanma</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Doğru kategoriyi belirle — vergi hesabı için zorunlu</span></div>
+          <div class="cl-item"><div class="cl-box" onclick="ck(this)"></div><span>Production partner kullanıyorsan Shop Settings'e ekle</span></div>
+        </div>
+        <div class="badge-row">
+          <div class="src-badge">✓ Kaynak: Etsy resmi bilgi çekirdeği · Güven 4/5</div>
+          <div class="risk-badge">⚠ İlk URL kalıcıdır</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tamamlama kartı -->
+    <div class="completion-card card">
+      <h3>Gün 4–30 yakında geliyor</h3>
+      <p>Temel kurulum tamamlandı. Devam eden günler bu prototipin bir sonraki sürümünde açılacak.<br>Bu arada Policy Guard ile ürün risklerini şimdiden kontrol edebilirsin.</p>
+      <button class="btn btn-primary" onclick="showScreen('landing')">← Ana Sayfaya Dön</button>
+    </div>
+
+  </div>
+</div><!-- /roadmap -->
+
+
+<script>
+  // ── State ──
+  const profile = { budget:'', time:'', product:'', priority:'' };
+  let step = 1;
+
+  // ── Screen switch ──
+  function showScreen(id) {
+    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.getElementById('header-back').style.display = id === 'landing' ? 'none' : '';
+    window.scrollTo({ top:0, behavior:'smooth' });
+  }
+
+  function goToOnboarding() {
+    step = 1;
+    showOb(1);
+    showScreen('onboarding');
+  }
+
+  // ── Onboarding ──
+  function showOb(n) {
+    document.querySelectorAll('.ob-step').forEach(s => s.classList.remove('active'));
+    document.getElementById('ob-' + n).classList.add('active');
+    document.getElementById('ob-step-label').textContent = `Adım ${n} / 4`;
+    document.getElementById('ob-progress').style.width = (n / 4 * 100) + '%';
+  }
+
+  function obNext() { if (step < 4) { step++; showOb(step); window.scrollTo(0,0); } }
+  function obPrev() { if (step > 1) { step--; showOb(step); window.scrollTo(0,0); } }
+
+  function pick(el, key, val) {
+    el.closest('.opt-list').querySelectorAll('.opt').forEach(o => o.classList.remove('sel'));
+    el.classList.add('sel');
+    profile[key] = val;
+  }
+
+  function pickPri(el, val) {
+    el.closest('.pri-grid').querySelectorAll('.pri-card').forEach(c => c.classList.remove('sel'));
+    el.classList.add('sel');
+    profile.priority = val;
+  }
+
+  function obSubmit() {
+    profile.product = document.getElementById('product-txt').value.trim() || 'Belirsiz';
+    buildChips();
+    showScreen('roadmap');
+  }
+
+  // ── Chips ──
+  function buildChips() {
+    const wrap = document.getElementById('rm-chips');
+    wrap.innerHTML = '';
+    const items = [
+      ['💰', profile.budget   || '—'],
+      ['⏱',  profile.time    || '—'],
+      ['📦', profile.product.length > 32 ? profile.product.slice(0,32)+'…' : (profile.product || 'Belirsiz')],
+      ['🎯', profile.priority === 'hızlı' ? '⚡ Hızlı başlangıç' : profile.priority === 'sağlam' ? '🏗 Sağlam temel' : '—'],
+    ];
+    items.forEach(([icon, text]) => {
+      const c = document.createElement('div');
+      c.className = 'chip';
+      c.textContent = icon + ' ' + text;
+      wrap.appendChild(c);
+    });
+  }
+
+  // ── Day cards ──
+  function toggleDay(id) {
+    document.getElementById(id).classList.toggle('open');
+  }
+
+  // ── Checkboxes ──
+  function ck(el) {
+    el.classList.toggle('done');
+    el.textContent = el.classList.contains('done') ? '✓' : '';
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+################################################################
+# ETSİ ANAHTAR KELİME VERİSİ — DOLDURMA ŞABLONU
+# Komut: /product-validate + /competitor-analysis + /roadmap
+# Kaynak: erank.io (ücretsiz plan) veya Marmalead
+#
+# NASIL DOLDURULUR:
+# 1. erank.io adresine git → ücretsiz hesap aç
+# 2. "Keyword Explorer" bölümüne gir
+# 3. Hedef anahtar kelimeyi ara
+# 4. Sonuçları aşağıdaki sütunlara göre kaydet
+#
+# SÜTUN AÇIKLAMALARI:
+# keyword            → Aradığın tam terim (Etsy'de aratılan)
+# aylik_arama        → Aylık tahmini arama hacmi (erank tahmini)
+# rekabet_seviyesi   → erank'ın verdiği: Dusuk / Orta / Yuksek / Cok_Yuksek
+# listing_sayisi     → Bu keyword için kaç aktif listing var (erank gösterir)
+# ort_fiyat_dusuk    → İlk sayfadaki listinglerin en düşük fiyatı ($)
+# ort_fiyat_yuksek   → İlk sayfadaki listinglerin en yüksek fiyatı ($)
+# ilk_sayfa_review   → İlk sayfadaki listinglerin ortalama review sayısı (tahmini)
+# trend              → Artıyor / Sabit / Dusuyor (erank trend grafiğinden)
+# sezon              → Yil_boyu / Sezonluk — sezonluksa hangi ay?
+# notlar             → Dikkat çeken şeyler, gözlemler, çelişkiler
+#
+# ÖNEMLİ UYARILAR:
+# - erank verileri tahmindir, kesin değil. Trend yönü için kullan.
+# - Ücretsiz planda bazı veriler kısıtlı — boş bırakabilirsin, "?" yaz
+# - Birden fazla varyasyonu gir: "leather wallet" + "personalized leather wallet"
+# - Veriyi topladığın tarihi dosya adına ekle: KEYWORD_DATA_2026_05.csv
+################################################################
+
+keyword,aylik_arama,rekabet_seviyesi,listing_sayisi,ort_fiyat_dusuk,ort_fiyat_yuksek,ilk_sayfa_review,trend,sezon,notlar
+
+################################################################
+# ÖRNEK DOLDURULMUŞ VERİ (gerçek değil — format göstermek için):
+################################################################
+
+personalized leather wallet,?,Cok_Yuksek,85000+,29,75,500+,Sabit,Yil_boyu,"Kalabalık. İlk sayfa yerleşik mağazalar. Yeni satıcı için zor."
+leather wallet men gift,?,Yuksek,42000,32,68,200+,Sabit,Yil_boyu,"Hediye bağlamı rekabeti biraz düşürüyor"
+gifts for men who have everything,?,Orta,12000,25,65,80+,Artıyor,Yil_boyu,"Fırsat. Rakip listing analizi de bunu doğruladı. İzle."
+hard to shop for men gift,?,Dusuk,3500,28,55,30+,Artıyor,Yil_boyu,"Düşük hacim ama düşük rekabet. Niş segment için değerli."
+personalized wallet husband,?,Yuksek,28000,35,60,300+,Sabit,Yil_boyu,""
+husband birthday gift,?,Yuksek,35000,20,80,150+,Sabit,Yil_boyu,"Geniş kategori, odaklanmak zor"
+just because gift for him,?,Dusuk,800,22,48,15+,?,Yil_boyu,"Çok düşük hacim ama rakip sıfır. Test edilebilir long-tail."
+groomsmen gift personalized,?,Orta,18000,25,65,100+,Artıyor,Sezonluk_Mayis_Eylul,"Düğün sezonu zirvesi. Yıl boyu ama yaz patlıyor."
+fathers day gift for dad,?,Cok_Yuksek,90000+,15,70,400+,Sezonluk,Sezonluk_Haziran,"Büyük hacim ama Haziran dışında düşüyor. Erken girmen lazım."
+unique mens gift,?,Orta,22000,20,60,120+,Sabit,Yil_boyu,""
+anniversary gift husband,?,Yuksek,45000,30,75,250+,Sabit,Yil_boyu,""
+meaningful gift for him,?,Dusuk,2200,25,55,20+,Artıyor,Yil_boyu,"Duygusal arama niyeti. Dönüşüm oranı yüksek olabilir."
+
+################################################################
+# KENDI VERİNİ BURAYA EKLE:
+################################################################
+
+################################################################
+# DOLDURMA İPUCU — ERANK ÜCRETSIZ PLANDA NE GÖRÜNEBİLİR:
+################################################################
+#
+# Görünen       : Rekabet seviyesi (Dusuk/Orta/Yuksek/Cok_Yuksek)
+#                 Listing sayısı yaklaşık
+#                 Trend yönü (grafik)
+#
+# Kısıtlı       : Kesin aylık arama rakamı (ücretli planda tam)
+#
+# Alternatif    : Aylık arama için "?" bırak.
+#                 Rekabet seviyesi + listing sayısı + trend yönü
+#                 karar için yeterli.
+#
+# Öncelik sırası: Dusuk_rekabet + Artıyor_trend = önce test et
+#                 Cok_Yuksek + Sabit = güçlü konumlandırma olmadan girme
+#
+################################################################

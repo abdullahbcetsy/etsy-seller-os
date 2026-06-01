@@ -1,0 +1,84 @@
+================================================================
+ETSİ RAKİP YORUM VERİSİ — DOLDURMA ŞABLONU
+================================================================
+Komut: /review-mining
+Minimum yorum sayısı: 15 (anlamlı pattern için)
+İdeal yorum sayısı : 30-50
+
+NASIL TOPLANIR:
+1. Etsy'de hedef nişi ara (örn: "personalized wooden tumbler")
+2. Satış hacmi yüksek 3-5 rakip ürünü aç
+   (Yüksek satış = çok review = daha güçlü sinyal)
+3. Ürün sayfasında "Reviews" bölümüne in
+4. Yorumları kopyala — tarih + yıldız + metin
+5. Birden fazla üründen topladıysan ürün adını belirt
+
+NE KOPYALANIR:
+✓ Yorum metni (tam)
+✓ Yıldız sayısı (1-5)
+✓ Yorum tarihi (ay/yıl yeterli)
+✓ Ürünü hangi rakip mağazadan aldıysan mağaza adı (isteğe bağlı)
+
+NE KOPYALANMAZ:
+✗ Yorumcu kullanıcı adı
+✗ Yorumcunun profil fotoğrafı veya kişisel bilgisi
+✗ Satıcının yoruma verdiği yanıtlar (ayrı dosyaya konabilir)
+
+FORMAT:
+---
+ÜRÜN ADI    : [ürünün başlığı veya kısa açıklaması]
+MAĞAZA ADI  : [isteğe bağlı]
+ÜRÜN FİYATI : [$XX.XX]
+TOPLAM YORUM: [mağazadaki toplam yorum sayısı]
+---
+
+YORUM 1 — [yıldız sayısı] yıldız
+Tarih: [Ay Yıl]
+"[yorum metni buraya — tam kopyala, kısaltma]"
+
+YORUM 2 — [yıldız sayısı] yıldız
+Tarih: [Ay Yıl]
+"[yorum metni]"
+
+[devam et...]
+
+================================================================
+ÖRNEK DOLDURULMUŞ VERİ (nasıl görünmeli):
+================================================================
+
+---
+ÜRÜN ADI    : Personalized Leather Wallet for Men
+MAĞAZA ADI  : CraftsbyMarcus
+ÜRÜN FİYATI : $44.00
+TOPLAM YORUM: 2.847
+---
+
+YORUM 1 — 5 yıldız
+Tarih: Mart 2025
+"Bought this for my husband's birthday and he absolutely loved it. The engraving was clean and exactly as I requested. Arrived in a beautiful gift box — I didn't need to wrap it separately. Fast shipping too, got here in 4 days. Already planning to order one for my dad."
+
+YORUM 2 — 4 yıldız
+Tarih: Ocak 2025
+"Great quality wallet, very soft leather. The monogram looks elegant. Only reason for 4 stars is it was slightly smaller than I expected from the photos — a size comparison would help. But my boyfriend uses it every day and loves it."
+
+YORUM 3 — 5 yıldız
+Tarih: Aralık 2024
+"Perfect Christmas gift for the man who has everything. He opened it and immediately said wow. The packaging made it feel really premium. Will definitely order again."
+
+[...]
+
+---
+ÜRÜN ADI    : [ikinci ürün — farklı rakip]
+[devam...]
+
+================================================================
+NOTLAR:
+================================================================
+- Farklı rakiplerden yorum karıştırabilirsin — /review-mining hangisinin
+  hangi üründen geldiğini belirtemez ama genel pattern'i çıkarır
+- Eğer belirli bir ürüne odaklanmak istiyorsan tek ürün yorumları koy
+  ve dosya adını değiştir: reviews_leather_wallet_marcus.txt gibi
+- 1-2 yıldızlı yorumları atma — şikayetler en değerli sinyal
+- 2024 öncesi yorumları ekleyebilirsin ama tarihi belirt —
+  sistem eski yorumları zayıflatır
+================================================================

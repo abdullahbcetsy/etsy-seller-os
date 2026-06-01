@@ -1,0 +1,193 @@
+================================================================
+CUSTOM FAMILY VACATION SHIRTS — RAKİP YORUM VERİSİ
+================================================================
+Komut        : /review-mining
+Niş          : Custom Family Vacation Shirts (POD)
+Veri kaynağı : Etsy.com — manuel kopyalama
+Minimum      : 20 yorum (bu niş için 15 yeterli değil — grup siparişi örüntüsü için daha fazlası lazım)
+İdeal        : 40–60 yorum, birden fazla üründen
+Doldurulma tarihi: [buraya tarihi yaz]
+
+NASIL TOPLANIR:
+1. Listing analizinde belirlediğin yüksek review'lu 3–4 rakip ürünü aç
+2. Her ürünün yorum bölümüne gir
+3. Tüm yıldız filtrelerini dengeli kullan:
+   — 5 yıldız (memnuniyet sinyali)
+   — 4 yıldız (küçük şikayetler)
+   — 3 yıldız ve altı (kritik sorunlar — en değerli)
+4. Yorum metnini tarih + yıldız ile birlikte kopyala
+5. Her ürün bloğunu ayrı başlıkla ayır
+
+BU NİŞTE ÖZELLİKLE ARANACAKLAR:
+□ Beden tutarsızlığı (aynı ailenin farklı bedenleri birbirinden farklı çıktı mı?)
+□ Renk/baskı kalitesi (solma, çatlama, renk kayması)
+□ Teslimat süresi ve tatil tarihiyle ilişkisi ("just in time" / "arrived late")
+□ Kişiselleştirme doğruluğu (isim, yıl, destinasyon hatalı geldi mi?)
+□ Grup siparişi boyutu (kaç kişilik? aile mi, extended family mi?)
+□ Kim organize etti ve neden bu ürünü seçti?
+□ Tekrar sipariş niyeti ("ordering again for next year")
+□ Paketleme yorumu (hediye kutulu geldi mi, önemli mi?)
+□ Fiyat-değer dengesi ("worth it" vs. "too expensive for the quality")
+================================================================
+
+---
+ÜRÜN #1
+---
+Ürün adı    : [ürünün kısa adı veya başlığı]
+Mağaza adı  : [isteğe bağlı]
+Fiyat       : $[      ]
+Toplam review: [      ]
+Toplanma tarihi: [      ]
+---
+
+YORUM 1 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[yorum metnini buraya kopyala]"
+
+YORUM 2 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 3 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 4 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 5 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 6 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 7 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 8 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 9 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 10 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+---
+ÜRÜN #2
+---
+Ürün adı    : [      ]
+Fiyat       : $[      ]
+Toplam review: [      ]
+Toplanma tarihi: [      ]
+---
+
+YORUM 11 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 12 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 13 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 14 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 15 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 16 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 17 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 18 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 19 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 20 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+---
+ÜRÜN #3 (isteğe bağlı — 3. üründen ek yorum)
+---
+Ürün adı    : [      ]
+Fiyat       : $[      ]
+Toplam review: [      ]
+---
+
+YORUM 21 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 22 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 23 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 24 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+YORUM 25 — [      ] yıldız
+Tarih: [Ay Yıl]
+"[      ]"
+
+[İstersen 40–60'a kadar devam et — aynı format]
+
+================================================================
+DOLDURURKEN ÖZELLIKLE NOT AL:
+================================================================
+
+BEDEN TUTARSIZLIĞI — bu nişe özel en kritik şikayet:
+Aynı ailede farklı bedenler sipariş edildiğinde gömlekler
+birbirinden farklı büyüklükte mi geliyor? Bu yorumlarda
+"size inconsistency", "different sizes didn't match", "one ran small"
+gibi ifadeler geçiyorsa kırmızı kalemle işaretle.
+
+TESLİMAT ZAMANI — tatil tarihiyle yarış:
+"Arrived just in time" veya "it was late, we missed wearing them"
+ifadesinin geçtiği yorumlarda sipariş tarihi ve tatil tarihi arasındaki
+farkı tespit etmeye çalış. Bu veriyi kargo taahhüdü ayarlamak için
+kullanacaksın.
+
+GRUP BÜYÜKLÜĞÜ — çok kişilik sipariş sinyal:
+"family of 5", "our group of 12", "20 people" gibi ifadeler geçiyorsa
+yanına grup büyüklüğünü not et. Büyük grup = yüksek sipariş değeri
+= fiyat itirazı daha az.
+
+TEKRAR SİPARİŞ NİYETİ:
+"already ordered for next year's trip" veya "ordering again for
+our cruise in July" gibi ifadeler geçiyorsa bu müşteri lifetime
+value yüksek demek — önemli sinyal.
+
+================================================================
+DOLDURMA NOTU:
+================================================================
+Bu dosyayı kaydettiğinde /review-mining komutuna şunu yaz:
+/review-mining data/raw/competitors/reviews/custom_family_vacation_shirts_reviews.txt
+================================================================
